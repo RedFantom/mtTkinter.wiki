@@ -4,8 +4,10 @@ Welcome to the help page of mtTkinter! mtTkinter is a thread-safe wrapper around
 ## Installation
 You can install mtTkinter in two ways. If you are on Python 2.7 or later, you can install the PyPI-package by executing `pip install mttkinter`, this is the preferred method. This will automatically download and install mtTkinter, and you can then import the module as follows:
 ```python
-from mttkinter import mtTkinter as tk
+import mttkinter
 ```
+As the mtTkinter module modifies Tkinter in memory, there is no need to change anything else in your program. Just import it once somewhere in your program, and everything should work smoothly.
+
 If you are using the legacy Python 2.6 or an even older version, you can copy the `mtTkinter.py` directly into `%PYTHON%/Libs/lib-tk` in order to import it as follows:
 ```python
 import mtTkinter as tk
