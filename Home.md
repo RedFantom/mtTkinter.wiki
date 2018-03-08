@@ -1,8 +1,8 @@
 # mtTkinter
-Welcome to the help page of mtTkinter! mtTkinter is a thread-safe wrapper around `Tkinter` in Python. This module is only useful for Python 2.x installations, as in Python 3 Tkinter is compiled with a flag that ensures thread-safety. This module was written by Allen B. Taylor, and is only redistributed by me for anyone who finds it useful.
+Welcome to the help page of mtTkinter! mtTkinter is a thread-safe wrapper around `Tkinter` in Python. This module was originally written by Allen B. Taylor, but has been updated for CI and Python 3 compatibility.
 
 ## Installation
-You can install mtTkinter in two ways. If you are on Python 2.7, you can install the PyPI-package by executing `pip install mttkinter`, this is the preferred method. This will automatically download and install mtTkinter, and you can then import the module as follows:
+You can install mtTkinter in two ways. If you are on Python 2.7 or later, you can install the PyPI-package by executing `pip install mttkinter`, this is the preferred method. This will automatically download and install mtTkinter, and you can then import the module as follows:
 ```python
 from mttkinter import mtTkinter as tk
 ```
